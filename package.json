@@ -1,0 +1,22 @@
+{
+  "name": "hey-agent",
+  "version": "0.1.0",
+  "description": "A mini coding agent that implements the Agent Skills spec",
+  "type": "module",
+  "bin": {
+    "hey-agent": "src/cli.js"
+  },
+  "scripts": {
+    "start": "node src/cli.js",
+    "test": "node --test",
+    "eval": "node eval/run.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.21.0",
+    "yaml": "^2.9.1"
+  }
+}
